@@ -1,42 +1,40 @@
 <pre>
 <b>
-/                      -    Root of the whole file system tree - Everything else<br>
-├── bin                -    Essential user commands - ls, cp, cat<br>
-├── boot               -    Kernel, initramfs and boot loader files - vmlinuz, grub/<br>
-├── dev                -    Device files - /dev/sda, /dev/null<br>
-├── etc                -    System-wide configuration	- /etc/fstab, /etc/ssh/<br>
-│   ├── passwd<br>
-│   ├── hostname<br>
-│   ├── hosts<br>
-│   └── ssh<br>
-├── home               -    Users’ home directories - /home/sanket<br>
-│   ├── sanket<br>
-│   └── vipul<br>
-├── lib                -    Shared libraries and kernel modules - libc.so.6, modules/<br>
-├── media              -    Mount points for removable media - /media/sanket/USB<br>
-├── mnt                -    Temporary mount point for admins - /mnt/backup<br>
-├── opt                -    Add-on software packages - /opt/google/chrome<br>
-├── proc               -    Virtual file system: processes and kernel info - /proc/cpuinfo<br>
-├── root               -    Home directory of the root user - /root/.bashrc<br>
-├── run                -    Runtime data since the last boot - PID files, sockets<br>
-├── sbin               -    System administration commands - fdisk, ip<br>
-├── srv                -    Data served by this system - /srv/www, /srv/ftp<br>
-├── sys                -    Virtual file system: devices and drivers - /sys/class/net<br>
-├── tmp                -    Temporary files, often cleared at boot - Session files<br>
-├── usr                -    Installed programs, libraries and docs - /usr/bin, /usr/share<br>
-│   ├── bin<br>
-│   ├── lib<br>
-│   ├── local<br>
-│   └── share<br>
-└── var                -    Variable data: logs, caches, spools - /var/log, /var/lib<br>
-    ├── log<br>
-    ├── cache<br>
-    ├── tmp<br>
-    └── www<br>
+/                      -    Root of the whole file system tree - Everything else
+├── bin                -    Essential user commands - ls, cp, cat
+├── boot               -    Kernel, initramfs and boot loader files - vmlinuz, grub/
+├── dev                -    Device files - /dev/sda, /dev/null
+├── etc                -    System-wide configuration	- /etc/fstab, /etc/ssh/
+│   ├── passwd
+│   ├── hostname
+│   ├── hosts
+│   └── ssh
+├── home               -    Users’ home directories - /home/sanket
+│   ├── sanket
+│   └── vipul
+├── lib                -    Shared libraries and kernel modules - libc.so.6, modules/
+├── media              -    Mount points for removable media - /media/sanket/USB
+├── mnt                -    Temporary mount point for admins - /mnt/backup
+├── opt                -    Add-on software packages - /opt/google/chrome
+├── proc               -    Virtual file system: processes and kernel info - /proc/cpuinfo
+├── root               -    Home directory of the root user - /root/.bashrc
+├── run                -    Runtime data since the last boot - PID files, sockets
+├── sbin               -    System administration commands - fdisk, ip
+├── srv                -    Data served by this system - /srv/www, /srv/ftp
+├── sys                -    Virtual file system: devices and drivers - /sys/class/net
+├── tmp                -    Temporary files, often cleared at boot - Session files
+├── usr                -    Installed programs, libraries and docs - /usr/bin, /usr/share
+│   ├── bin
+│   ├── lib
+│   ├── local
+│   └── share
+└── var                -    Variable data: logs, caches, spools - /var/log, /var/lib
+    ├── log
+    ├── cache
+    ├── tmp
+    └── www
 </b>
-<br>
-<br>
-</pre>
+
 
 
 <b>/</b>
@@ -75,7 +73,7 @@ Shared libraries needed by the programs in /bin and /sbin, such as the C library
 
 <b>/media</b>
 
-Desktop environments mount USB drives, SD cards and DVDs here automatically, usually as /media/<username>/<label>. Some distributions use /run/media/<username> instead.
+Desktop environments mount USB drives, SD cards and DVDs here automatically, usually as /media/< username>/< label>. Some distributions use /run/media/< username> instead.
 
 
 <b>/mnt</b>
@@ -121,11 +119,12 @@ Any user or program can write temporary files to /tmp. Don’t store anything th
 
 Despite the name, /usr isn’t for user files. It contains the bulk of the installed operating system and is meant to be read-only and shareable:
 
-<b>/usr/bin</b> – most user commands
-<b>/usr/sbin</b> – non-essential admin commands
-<b>/usr/lib</b> – libraries and internal program files
-<b>/usr/include</b> – C header files for development
-<b>/usr/share</b> – architecture-independent data: documentation, man pages, icons, timezone data
-<b>/usr/local</b> – software you compile or install yourself, outside the package manager. It has its own bin, lib, etc and share, so make install doesn’t overwrite distribution files.
+<b>/usr/bin</b> – most user commands<br>
+<b>/usr/sbin</b> – non-essential admin commands<br>
+<b>/usr/lib</b> – libraries and internal program files<br>
+<b>/usr/include</b> – C header files for development<br>
+<b>/usr/share</b> – architecture-independent data: documentation, man pages, icons, timezone data<br>
+<b>/usr/local</b> – software you compile or install yourself, outside the package manager. It has its own bin, lib, etc and share, so make install doesn’t overwrite distribution files.<br>
 
 
+</pre>
